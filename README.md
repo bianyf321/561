@@ -15,3 +15,6 @@ Welcome to my Tableau portfolio for MIS 561.
 
 ### Assignment 9 – Bear Down Bank
 - **Tableau Visualization:** [View on Tableau Public](https://public.tableau.com/app/profile/yufan.bian/viz/H9_17950525945620/1?publish=yes)
+
+### Final 
+- **Tableau Visualization:** [View on Tableau Public(https://public.tableau.com/app/profile/yufan.bian/viz/Final_17974648987570/AmericanExpressCustomerAttritionAnalysis?publish=yes)
